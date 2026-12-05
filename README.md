@@ -29,3 +29,25 @@ Fitur yang dikembangkan dalam KantinKita meliputi:
 - docs/kebutuhan-nonfungsional.md: Kebutuhan nonfungsional.
 - docs/user-stories.md: Daftar user story.
 - docs/acceptance-criteria.md: Kriteria penerimaan fitur.
+
+## 5. Panduan Menjalankan Repository
+
+### Persiapan
+- Memiliki akun GitHub.
+- Menginstal Git.
+- Menginstal Visual Studio Code.
+
+### Langkah Penggunaan
+1. Clone repository dari GitHub.
+2. Masuk ke direktori repository.
+3. Buka repository menggunakan Visual Studio Code.
+4. Periksa dokumentasi pada folder docs.
+5. Lakukan perubahan sesuai kebutuhan proyek.
+6. Gunakan git add, git commit, dan git push untuk menyimpan perubahan ke GitHub.
+
+### Alur Kontribusi
+1. Mengambil repository dari GitHub.
+2. Melakukan perubahan pada file.
+3. Memeriksa perubahan menggunakan git status.
+4. Membuat commit dengan pesan yang sesuai.
+5. Mengirim perubahan ke GitHub menggunakan git push.
